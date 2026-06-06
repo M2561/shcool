@@ -1,0 +1,45 @@
+<odoo>
+    <record id="teacher_action"
+            model="ir.actions.act_window">
+        <field name="name" >teachr</field>
+        <field name="res_model">teacher</field>
+    </record>
+    #TREE View
+    <record id="teacher_view_tree" model="ir.ui.view">
+        <field name="name">teacher_tree</field>
+        <field name="model">teacher</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name"/>
+                <field name="subject"/>
+                <field name="phone"/>
+                <field name="course_ids"  />
+            </tree>
+        </field>
+    </record>
+
+    <record id="teacher_form_view" model="ir.ui.view">
+        <field name="name">teacher_view</field>
+        <field name="model">teacher</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+
+                        <field name="name"/>
+                        <field name="subject"/>
+                        <field name="phone"/>
+                        <field name="course_ids" widget="many2many_tags"/>
+                    </group>
+                </sheet>
+            </form>
+
+        </field>
+
+    </record>
+
+
+    <menuitem id="teacher_child" name="teachers data " parent="teacher_Parent"
+              action="teacher_action"/>
+
+</odoo>

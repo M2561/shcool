@@ -1,0 +1,35 @@
+<odoo>
+    <record id="cours_action"
+            model="ir.actions.act_window">
+        <field name="name" >co</field>
+        <field name="res_model">courses</field>
+
+    </record>
+    <record id="course_seach_view" model="ir.ui.view">
+        <field name="name">search_in_course</field>
+        <field name="model">courses</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="capacity"/>
+                <field name="teacher_id"/>
+                <filter name="group_by_teacher" string="teacher group" context="{'group_by':'teacher_id'}" />
+                <filter name="test filter" string="test filter " domain="['|',('teacher_id','=','muhamoud')
+                                                                             ,('teacher_id','=','ali')]"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="check_expire_date_for_courses" model="ir.cron">
+        <field name="name">course expire</field>
+        <field name="model_id" ref="model_courses"/>
+        <field name="state">code</field>
+        <field name="code">model.check_expire_date()</field>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
+        <field name="numbercall">-1</field>
+        <field name="active">True</field>
+    </record>
+    <menuitem id="course_child" name="courses data " parent="course_Parent"
+              action="cours_action"/>
+
+</odoo>

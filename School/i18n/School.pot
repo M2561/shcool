@@ -1,0 +1,299 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* School
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0-20260314\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-11 13:19+0000\n"
+"PO-Revision-Date: 2026-05-11 13:19+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: School
+#: model:ir.model.fields,field_description:School.field_teacher__name
+msgid " teacher Name"
+msgstr ""
+
+#. module: School
+#: model:ir.model.fields,field_description:School.field_students__active
+msgid "Active"
+msgstr ""
+
+#. module: School
+#: model:ir.model.fields,field_description:School.field_students__age
+msgid "Age"
+msgstr ""
+
+#. module: School
+#: model_terms:ir.ui.view,arch_db:School.students_record
+msgid "All courses"
+msgstr ""
+
+#. module: School
+#: model:ir.model.fields,field_description:School.field_courses__capacity
+#: model:ir.model.fields,field_description:School.field_students__capacity_related
+msgid "Capacity"
+msgstr ""
+
+#. module: School
+#: model:ir.model.fields,field_description:School.field_students__course_ids
+#: model:ir.model.fields,field_description:School.field_teacher__course_ids
+msgid "Course"
+msgstr ""
+
+#. module: School
+#: model:ir.model.fields,field_description:School.field_courses__create_uid
+#: model:ir.model.fields,field_description:School.field_students__create_uid
+#: model:ir.model.fields,field_description:School.field_teacher__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: School
+#: model:ir.model.fields,field_description:School.field_courses__create_date
+#: model:ir.model.fields,field_description:School.field_students__create_date
+#: model:ir.model.fields,field_description:School.field_teacher__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: School
+#: model:ir.model.fields,field_description:School.field_courses__display_name
+#: model:ir.model.fields,field_description:School.field_students__display_name
+#: model:ir.model.fields,field_description:School.field_teacher__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: School
+#: model:ir.model.fields,field_description:School.field_students__gender
+msgid "Gender"
+msgstr ""
+
+#. module: School
+#: model_terms:ir.ui.view,arch_db:School.report_student_teacher_template
+msgid "General Table"
+msgstr ""
+
+#. module: School
+#: model_terms:ir.ui.view,arch_db:School.report_student_teacher_template
+msgid "Hello to our Report"
+msgstr ""
+
+#. module: School
+#: model:ir.model.fields,field_description:School.field_courses__id
+#: model:ir.model.fields,field_description:School.field_students__id
+#: model:ir.model.fields,field_description:School.field_teacher__id
+msgid "ID"
+msgstr ""
+
+#. module: School
+#: model:ir.model.fields,field_description:School.field_sale_order__inh_classic
+msgid "Inh Classic"
+msgstr ""
+
+#. module: School
+#: model:ir.model.fields,field_description:School.field_courses__write_uid
+#: model:ir.model.fields,field_description:School.field_students__write_uid
+#: model:ir.model.fields,field_description:School.field_teacher__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: School
+#: model:ir.model.fields,field_description:School.field_courses__write_date
+#: model:ir.model.fields,field_description:School.field_students__write_date
+#: model:ir.model.fields,field_description:School.field_teacher__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: School
+#: model:ir.model.fields,field_description:School.field_students__mail
+msgid "Mail"
+msgstr ""
+
+#. module: School
+#: model:ir.model.fields,field_description:School.field_courses__name
+#: model:ir.model.fields,field_description:School.field_students__name
+msgid "Name"
+msgstr ""
+
+#. module: School
+#: model:ir.model.fields,field_description:School.field_sale_order__name
+msgid "Order Reference"
+msgstr ""
+
+#. module: School
+#: model:ir.model.fields,field_description:School.field_teacher__phone
+msgid "Phone"
+msgstr ""
+
+#. module: School
+#: model:ir.model,name:School.model_sale_order
+msgid "Sales Order"
+msgstr ""
+
+#. module: School
+#: model:ir.model.fields,field_description:School.field_students__state
+msgid "State"
+msgstr ""
+
+#. module: School
+#: model:ir.model.fields,field_description:School.field_courses__student_ids
+msgid "Student"
+msgstr ""
+
+#. module: School
+#: model:ir.model.fields,field_description:School.field_courses__student_count
+msgid "Student Count"
+msgstr ""
+
+#. module: School
+#: model:ir.ui.menu,name:School.Student_child
+msgid "Students data "
+msgstr ""
+
+#. module: School
+#: model:ir.ui.menu,name:School.Students_Root
+msgid "Studentsaaaaaaaaa"
+msgstr ""
+
+#. module: School
+#: model:ir.model.fields,field_description:School.field_teacher__subject
+msgid "Subject"
+msgstr ""
+
+#. module: School
+#: model:ir.model.fields,field_description:School.field_courses__teacher_id
+msgid "Teacher"
+msgstr ""
+
+#. module: School
+#: model:ir.ui.menu,name:School.teacher_Root
+msgid "Teachers"
+msgstr ""
+
+#. module: School
+#: model:ir.model.fields.selection,name:School.selection__students__state__inactive
+msgid "absent"
+msgstr ""
+
+#. module: School
+#: model:ir.model.fields.selection,name:School.selection__students__state__active
+msgid "active"
+msgstr ""
+
+#. module: School
+#: model_terms:ir.ui.view,arch_db:School.students_record
+msgid "addtional info"
+msgstr ""
+
+#. module: School
+#: model_terms:ir.ui.view,arch_db:School.students_record
+msgid "baic info"
+msgstr ""
+
+#. module: School
+#: model_terms:ir.ui.view,arch_db:School.students_record
+msgid "click here"
+msgstr ""
+
+#. module: School
+#: model_terms:ir.ui.view,arch_db:School.students_record
+msgid "click to_sickleave"
+msgstr ""
+
+#. module: School
+#: model:ir.actions.act_window,name:School.cours_action
+msgid "co"
+msgstr ""
+
+#. module: School
+#: model:ir.model,name:School.model_courses
+#: model:ir.ui.menu,name:School.course_Parent
+msgid "courses"
+msgstr ""
+
+#. module: School
+#: model:ir.ui.menu,name:School.course_child
+msgid "courses data "
+msgstr ""
+
+#. module: School
+#: model:ir.ui.menu,name:School.course_Root
+msgid "coursesssssss"
+msgstr ""
+
+#. module: School
+#: model:ir.model.fields.selection,name:School.selection__students__gender__female
+msgid "female"
+msgstr ""
+
+#. module: School
+#: model_terms:ir.ui.view,arch_db:School.report_student_teacher_template
+msgid "mail"
+msgstr ""
+
+#. module: School
+#: model:ir.model.fields.selection,name:School.selection__students__gender__male
+msgid "male"
+msgstr ""
+
+#. module: School
+#: model_terms:ir.ui.view,arch_db:School.report_student_teacher_template
+msgid "name"
+msgstr ""
+
+#. module: School
+#: model:ir.actions.report,name:School.action_student_teacher_report
+msgid "report_test_print"
+msgstr ""
+
+#. module: School
+#: model:ir.model.fields.selection,name:School.selection__students__state__sick
+msgid "sickleave"
+msgstr ""
+
+#. module: School
+#: model:ir.model,name:School.model_students
+#: model:ir.ui.menu,name:School.Student_Parent
+msgid "students"
+msgstr ""
+
+#. module: School
+#: model:ir.ui.menu,name:School.Student_Parent2
+msgid "students2"
+msgstr ""
+
+#. module: School
+#: model:ir.model,name:School.model_teacher
+#: model:ir.ui.menu,name:School.teacher_Parent
+msgid "teacher"
+msgstr ""
+
+#. module: School
+#: model_terms:ir.ui.view,arch_db:School.course_seach_view
+msgid "teacher group"
+msgstr ""
+
+#. module: School
+#: model:ir.ui.menu,name:School.teacher_child
+msgid "teachers data "
+msgstr ""
+
+#. module: School
+#: model:ir.actions.act_window,name:School.teacher_action
+msgid "teachr"
+msgstr ""
+
+#. module: School
+#: model_terms:ir.ui.view,arch_db:School.course_seach_view
+msgid "test filter"
+msgstr ""
+
+#. module: School
+#: model:ir.actions.act_window,name:School.student_action
+msgid "tt"
+msgstr ""

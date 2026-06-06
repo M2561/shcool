@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!--    &lt;!&ndash; 2️⃣ قالب التصميم (QWeb Template) &ndash;&gt;-->
+
+
+    <!-- 1️⃣ بطاقة تعريف التقرير (Action) -->
+    <record id="action_student_teacher_report" model="ir.actions.report">
+        <field name="name">report_test_print</field>
+        <field name="model">students</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="binding_model_id" ref="model_students"/>
+        <field name="binding_type">report</field>
+        <field name="report_name">School.report_student_teacher_template</field>
+        <field name="report_file">School.report_student_teacher_template</field>
+    </record>
+    <template id="report_student_teacher_template">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <t t-foreach="docs" t-as="o">
+                    <h1>Hello to our Report</h1>
+                    <table>
+                        <thead>
+                            <th colspan="4">General Table</th>
+                        </thead>
+                        <tbody>
+                            <br/>
+                            <td>name</td>
+                            <td>mail</td>
+                            <br/>
+                             <td> <t t-esc="o.name"></t></td>
+                            <td> <t t-esc="o.mail"></t></td>
+                        </tbody>
+                    </table>
+                </t>
+            </t>
+        </t>
+
+    </template>
+
+
+    <record id="course_report_rec" model="ir.actions.report">
+        <field name="name">course_report_print</field>
+        <field name="model">courses</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="binding_model_id" ref="model_courses"/>
+        <field name="binding_type">report</field>
+        <field name="report_name">School.course_report_template</field>
+         <field name="report_file">School.course_report_template</field>
+        <field name="print_report_name">(object.name or 'Course_Report').replace(' ', '_')</field>
+    </record>
+
+    <template id="course_report_temp">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="co">
+                <h1>hello to course <t t-esc="co.name"> </t> report</h1>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>name</th>
+                            <th>capavity</th>
+                            <th>teacher</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                             <td><t t-esc="co.name"></t></td>
+                             <td><t t-esc="co.capacity"></t></td>
+                             <td><t t-esc="co.teacher_id.name"></t></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </t>
+        </t>
+
+    </template>
+
+
+<template id="course_report_template">
+    <!-- 1️⃣ استخدم external_layout عشان يجيب الهيدر/الفوتر ويخلق عنصر <main> -->
+    <t t-call="web.html_container">
+
+        <!-- 2️⃣ لازم يكون فيه <div class="page"> عشان Odoo يلاقي المكان يحط فيه المحتوى -->
+
+
+            <h1 class="text-center mb-4">course report</h1>
+
+            <table class="table table-bordered">
+                <th colspan="4" class="table-light">
+                    <tr style="width: 100%; border-collapse: collapse; margin-top: 20px;">
+                        <th   style="background-color: #4CAF50; color: white;">Course name </th>
+                        <th style="border: 2px solid black; padding: 12px; text-align: center; font-weight: bold;">Capacity</th>
+                        <th class="text-center">teacher</th>
+                    </tr>
+                </th>
+                <tbody>
+                    <t t-foreach="docs" t-as="doc">
+                        <tr>
+                            <td class="text-center"><span t-field="doc.name"/></td>
+                            <td class="text-center"><span t-field="doc.capacity"/></td>
+                            <td class="text-center">
+                                <span t-if="doc.teacher_id" t-field="doc.teacher_id.name"/>
+                                <span t-else="" class="text-muted"> No teacher</span>
+                            </td>
+                        </tr>
+                    </t>
+                </tbody>
+            </table>
+
+
+    </t> <!-- ✅ نهاية t-call -->
+</template>
+
+</odoo>

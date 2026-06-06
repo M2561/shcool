@@ -1,0 +1,23 @@
+<odoo>
+
+    #STUDENT
+    <menuitem id="Students_Root" name ="Students"
+     web_icon="School,School\Static\description\icon.png" />
+    <menuitem id = "Student_Parent" name="students" parent="Students_Root"/>
+
+
+
+
+
+
+    #COURSE
+    <menuitem id="course_Root" name ="courses"/>
+    <menuitem id = "course_Parent" name="courses" parent="course_Root"/>
+
+
+    #TEACHER
+<menuitem id="teacher_Root" name ="Teachers"/>
+    <menuitem id = "teacher_Parent" name="teacher" parent="teacher_Root"
+     groups="School.teacher_group" />
+
+</odoo>

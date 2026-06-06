@@ -1,0 +1,90 @@
+<odoo>
+    <record id="student_action" model="ir.actions.act_window">
+        <field name="name">studend</field>
+        <field name="res_model">students</field>
+    </record>
+
+
+    <record id="students_record" model="ir.ui.view">
+        <field name="name">form for students</field>
+        <field name="model">students</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <header>
+                        <button name="change_to_inactive" type="object" string="click here "
+                                invisible="state == 'sick'" />
+                        <button name="change_to_sickleave" type="object"  class="btn-primary" string="click to_sickleave " />
+                        <field name="state" widget="statusbar" statusbar_visible="active,inactive,sick,closed" />
+                    </header>
+                    <div>
+                        <label for="name"/>
+                        <h1>
+                            <field name="name"/>
+
+                        </h1>
+                    </div>
+                    <group>
+                        <group string="baic info" col="2">
+
+                            <field name="age"/>
+                            <field name="capacity_related"/>
+                            <field name="active"/>
+                        </group>
+
+                        <group string="addtional info">
+                            <field name="gender"/>
+                            <field name="mail"/>
+                            </group>
+                            <group string="All courses">
+                                <field name="course_ids"/>
+                            </group>
+
+
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="all_data_in_view" model="ir.ui.view">
+        <field name="name">allData</field>
+        <field name="model">students</field>
+        <field name="arch" type="xml">
+            <tree class="header_custom">
+                <field name="name" />
+                  <field name="state"/>
+                <field name="age"/>
+                <field name="mail"/>
+                <field name="gender" optional="1"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="search" model="ir.ui.view">
+        <field name="name">search</field>
+        <field name="model">students</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+
+                <field name="age"/>
+                <field name="mail"/>
+                <field name="gender"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="server_action" model="ir.actions.server">
+        <field name="name">server_Action </field>
+        <field name="model_id" ref="model_students"/>
+        <field name="binding_model_id" ref="model_students"/>
+        <field name="state">code</field>
+        <field name="code"> action=records.change_to_closed()</field>
+
+    </record>
+
+    <menuitem id="Student_child" name="Students data " parent="Student_Parent"
+              action="student_action"
+               groups="School.teacher_group"/>
+</odoo>

@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+st,st,model_students,School.teacher_group,1,1,1,1
+co,co,model_courses,,1,1,1,1
+ta,ta,model_teacher,,1,1,1,1

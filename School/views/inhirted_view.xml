@@ -1,0 +1,12 @@
+<odoo>
+<record id="student_action_inhrt" model="ir.ui.view">
+    <field name="name">inherit view</field>
+    <field name="model">sale.order</field>
+    <field name="inherit_id" ref="sale.view_order_form"/>
+    <field name="arch" type="xml">
+        <xpath expr="//field[@name='partner_id']" position="after">
+            <field name="inh_classic"/>
+        </xpath>
+    </field>
+</record>
+    </odoo>

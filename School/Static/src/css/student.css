@@ -1,0 +1,6 @@
+.header_custom table thead > tr >th{
+background-color: #0b0d63 !important;
+
+color:white;
+font-style: italic;
+}
